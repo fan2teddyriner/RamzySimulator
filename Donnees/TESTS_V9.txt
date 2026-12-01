@@ -1,0 +1,12 @@
+V9 — RAPPORT DES VÉRIFICATIONS (24 novembre 2026)
+- Compilation cross-Windows 64 bits : RamzySimulator.exe et RamzySimulatorGUI.exe : OK.
+- -98 : nouveaux changements (8 catégories, sauvegarde V8/V9) : 0 échec.
+- -97 : Battle Royale joué automatiquement sans modifier la santé ou les
+        personnages : victoire après élimination des 19 opposants : OK.
+- -92 : cadence élevée 300 Hz des mini-jeux : 0 échec.
+- -91 : 240 rafraîchissements Dating Sim / 400 Ramzy vs Zombie : 0 échec.
+- -12 : régression Médecine et sauvegarde : 0 échec.
+- -77 : campagne, emprunts, nouveaux candidats et parrainages : 0 échec.
+- -66 : anciennes quêtes et migration de sauvegarde : 0 échec.
+- -65 : événements, Superstars et compatibilité des sauvegardes : 0 échec.
+- Pas de mesure de FPS ou d'essai natif Windows effectué ici.

@@ -1,0 +1,36 @@
+RAMZY SIMULATOR — MONTPARNASSE
+
+Décompresse le dossier complet et ouvre RamzySimulatorGUI.exe.
+Si tu changes de dossier, copie ton fichier ramzy.sav à côté de l'exécutable
+pour retrouver ta partie. Le fichier ramzy.cfg mémorise le mode plein écran.
+
+Battle royale
+------------
+Depuis l'Élysée, choisis « Présidence à vie » ou « Dictature : battle royale ».
+Ramzy commence sans arme. Traverse une caisse pour ramasser un pistolet, une
+mitraillette ou un fusil à pompe. Déplace-toi avec ZQSD, WASD ou les flèches.
+Vise à la souris, puis clique ou utilise Espace. Les abris arrêtent les tirs
+des deux camps. Les 19 candidats fictifs arrivent en trois vagues et visent
+tous Ramzy. Une victoire applique le régime choisi à ta partie.
+
+Affichage
+---------
+Les mini-jeux sont rendus à la résolution de la fenêtre, y compris en plein
+écran. F11 bascule en plein écran. F9 affiche la cadence mesurée en jeu.
+Les FPS dépendent de la machine et de la résolution.
+
+Édition Carrière & Cinéma
+------------------------
+Carrière > Historique affiche quatre affiches par page, de la sortie la plus
+récente à la plus ancienne. Le palmarès enregistre les nominations et prix
+obtenus à partir de cette édition. Chaque film en production a aussi son
+affiche dans Projets. Les anciennes parties retrouvent les titres encore
+présents dans leur fichier de sauvegarde.
+
+Dans Réseau, les espoirs de l'académie et les talents signés peuvent proposer
+un projet. Chaque personne peut être sollicitée une fois par semaine.
+Le sélecteur de temps propose des avances de 30, 60 et 90 jours.
+Les dépenses électorales sont imputées au compte de campagne. Les collectes
+de dons sont hebdomadaires et tout solde de prêt non couvert est reporté
+sur la campagne suivante. Les actions privées au sein d'un parti restent
+distinctes de la campagne présidentielle.

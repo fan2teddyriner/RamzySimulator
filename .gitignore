@@ -1,0 +1,6 @@
+*.sav
+*.bak
+*.obj
+ramzy.cfg
+.godot/
+__pycache__/

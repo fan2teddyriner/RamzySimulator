@@ -1,0 +1,7 @@
+RAMZY SIMULATOR - jeu de gestion en C (parodie / fan-game)
+Lancer RamzySimulator.exe dans Windows Terminal ou PowerShell (Windows 10+).
+Une sauvegarde automatique "ramzy.sav" est créée à côté de l'exe chaque semaine.
+
+Fichiers : ramzy.c (moteur) · ui.inc (interface) · platform.h (couche Windows/Linux) · build.sh
+Les chiffres (patrimoine, cachets, notes des personnalités) sont des estimations de jeu, pas des données réelles.
+Version console : touche J = passer le temps (de 1 jour à 1 mois).

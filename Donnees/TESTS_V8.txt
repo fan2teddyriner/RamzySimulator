@@ -1,0 +1,12 @@
+RAMZY SIMULATOR V8 - TESTS
+=========================
+Version: 2026-11-24
+Build: ./build_all.sh (Windows x64 Clang/lld-link) : OK.
+Tests Linux avec gcc -O1 -DGUI_BUILD -o gui_test ramzy.c -lm :
+-92 : OK, 0 echec (300 ticks/s, charme et degats zombies)
+-91 : OK, 0 echec (240 images Dating Sim, 400 images Zombie)
+-12 : OK, 0 anomalie (Medecine)
+-77 : OK, 0 echec (Presidentielle)
+-66 : OK, 0 echec (Quetes, economie, migration)
+-65 : OK, 0 echec (Superstars, Gerard, famille)
+Correctif GDI Windows: inspecte et compile, PAS mesure sur Windows.

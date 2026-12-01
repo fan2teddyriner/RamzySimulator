@@ -1,0 +1,137 @@
+RAMZY SIMULATOR - interface graphique HD (style Football Manager)
+
+COMPILER (clang + lld + llvm-dlltool, Linux / WSL) :
+    ./build_gui.sh          ->  RamzySimulatorGUI.exe  (Windows 10+, aucune installation requise)
+La version console reste disponible : ./build.sh -> RamzySimulator.exe (sans la politique).
+
+AFFICHAGE
+  Rendu à la résolution réelle de l'écran (1080p, 1440p, 4K...), formes anti-crénelées (GDI+), texte ClearType.
+  F11 ou Alt+Entrée : plein écran (mémorisé dans ramzy.cfg). La fenêtre est redimensionnable.
+
+DOSSIER "BONUS" (menu de gauche) > onglet "Politique"
+  Mon parti    : 16 partis réels ; adhérer fait apparaître le champ "Politique" (influence) dans tes stats.
+  Programme    : 12 domaines x 5 positions, chiffrage, cohérence, attrait par catégorie d'électeurs.
+  Campagne     : investiture / dissident / indépendant, 500 parrainages, meetings, médias, financement,
+                 sondages, 1er tour, ralliements, débat, 2nd tour. Présidentielle tous les 5 ans (2027, 2032...).
+  Comparateur  : ton programme face à ceux des vrais candidats.
+  Élu(e) président(e) : le jeu devient la gestion de la France (budget, impôts, gouvernement, Assemblée,
+  49.3, dissolution, référendum, réformes de TON programme, crises) jusqu'à la démission ou la fin du mandat.
+  Deux mandats consécutifs maximum.
+
+BOÎTE DE PROD (Ma société > Société / Boîtes de prod / Écurie)
+  Départ        : tu es patron de la société réelle de Ramzy, "4 Mecs à Lunettes" (annuaire Unifrance).
+  Changer       : postule dans 9 maisons (Gaumont, Pathé, StudioCanal, UGC, Mandarin, Quad, Fidélité, Chi-Fou-Mi, Marathon).
+                  Employé(e) : salaire, frais fixes payés, dotation trimestrielle, bonus de financement/qualité et équipe
+                  fournie... mais la maison garde une part des recettes. Notoriété et prestige minimums exigés.
+  Ou créer      : quitte la maison et fonde / reprends ta société (nom libre), ou renomme la tienne.
+  Écurie        : les talents que tu signes (cachets -40 %, toujours partants, progressent, commissions). Ceux qui
+                  t'apprécient (relation 55+) te suivent si tu changes de boîte.
+
+DUO (Réseau, bandeau du haut)
+  Tu commences en duo avec Éric. Tu peux rompre (relation, moral et image en baisse), rester en solo ou former un duo
+  avec un autre contact ou un talent de ton écurie. L'alchimie monte de film en film et fixe le bonus de qualité.
+
+MES PROCHES (Famille & maison > onglet "Mes proches")
+  6 proches : conjoint(e), 2 enfants, mère, père, frère / sœur. Noms GÉNÉRIQUES, renommables (bouton "Renommer") : le jeu
+  ne représente aucune vraie personne privée. Chaque proche a une relation (0-100) qui suit ton bonheur familial ;
+  "Passer du temps" (1 fois / semaine), cadeau (80 €), sortie (180 €), achats, temps en famille et événements l'améliorent.
+  Le surmenage abîme surtout la relation avec ton / ta conjoint(e). Relation < 20 pendant 4 semaines d'affilée (avertissement,
+  puis ultimatum) : il / elle te QUITTE (partage des biens -30 % de ton compte, famille -30, bonheur -20, enfants -10).
+
+RÉSEAU : les talents de ton écurie sont maintenant dans tes relations (après les contacts, par pages) : appeler,
+  dîner, demander un projet ; l'activité "Réseau" de l'Agenda les fait aussi progresser.
+
+DOSSIER "BONUS" > "Dating Sim" (cookie clicker de séduction)
+  Clique sur le cœur pour gagner du CHARME ; la Boutique (générateurs + améliorations) en produit seule (le charme
+  s'accumule tant que le jeu est ouvert ; sauvegarde auto toutes les 60 s). Choisis quelqu'un dans le carnet (contacts, écurie,
+  académie, célébrités, jeunes espoirs ; les responsables politiques sont exclus) puis dépense ton charme : cadeaux (affection),
+  puis étapes Se présenter > Café > Dîner > Sortir ensemble > Mariage. Plus la personne est célèbre, plus c'est cher ;
+  tes proches font des prix. Marié(e) : +25 % de production, bonheur +. Épouser quelqu'un alors que tu as déjà un(e)
+  conjoint(e) : il / elle te quitte (même sanction). Le / la conjoint(e) du dating sim prend la place de "conjoint(e)" dans Mes proches
+  et peut aussi te quitter si tu le / la négliges. Divorce possible (5 % de ton compte).
+  Gag de jeu : aucune réplique n'est prêtée aux personnalités citées.
+
+ACADÉMIE DES TALENTS (menu de gauche)
+  Chaque année (janvier) : 12 candidats - ex-stars / sportifs / créateurs, anciens politiques et jeunes espoirs inconnus
+  (fictifs). 3 signatures par an dans ta boîte (prime = 1/4 de cachet) ; si tu es employé(e), tu SUGGÈRES à ton patron.
+  Les grands noms peuvent décliner si ta boîte manque de stature. Les jeunes progressent vers leur potentiel.
+
+RETRAITES
+  Contacts et talents prennent leur retraite : un contact est remplacé par un successeur dans ton carnet ; un duo prend
+  fin. Les figures de partis (onglet Politique) se retirent aussi : le parti choisit alors une autre figure,
+  ou un successeur fictif, pour les présidentielles suivantes.
+
+AUDIO (musique de fond + bruitages)
+  Tout est synthétisé par le jeu en temps réel (aucun fichier son, winmm.dll / waveOut). Musique lo-fi chill en boucle de 8 mesures ;
+  bruitages : clic, changement d'onglet, fenêtres, gain d'argent (vert), avertissement (jaune), erreur (rouge), semaine suivante,
+  événement, élections, virus, plantes du labo, cœur du dating sim, nouvelle partie, game over.
+  Interrupteurs « Musique » / « Sons » en bas à gauche (ou touches M et N) ; réglage mémorisé dans ramzy.aud.
+  Sans carte son, le jeu démarre normalement en silence.
+
+CAPACITÉ DE TRAVAIL & BONHEUR
+  La capacité de travail est de 10 points par semaine (au lieu de 6). Le « mental » s'appelle désormais « Bonheur » : sous 60, la
+  capacité baisse dynamiquement (60 -> 10, 50 -> 9, 30 -> 7, 0 -> 4). Moins tu es heureux, moins tu peux porter de projets ;
+  en surcharge, santé / bonheur / famille s'effondrent encore plus : la spirale est réelle, planifie repos et thérapie.
+
+ROYALTIES (Finances > panneau « Royalties »)
+  Un an (52 semaines) après la sortie, chaque film, série, court, web-série ou spectacle te verse des droits chaque semaine pendant
+  5 ans (100 % / 70 / 50 / 35 / 25 %). Le montant est dynamique : proportionnel aux entrées (ou vues / recettes) ET au nombre de
+  casquettes tenues (producteur x1,5 · réalisateur x1,2 · acteur x1,0 [x0,5 si simple engagé] · scénariste x0,8), avec un aléa
+  hebdomadaire (rediffusions, VOD, bonus TV) et ta notoriété du moment. Versements nets de commission d'agent et d'impôts.
+  Les œuvres sorties avant cette mise à jour (anciennes sauvegardes) ne rapportent pas de royalties.
+
+TÉLÉPHONE (icône en haut, ou touche P) - RAMZY IA (ASSISTANT LOCAL)
+  Le chat n'utilise aucune API ni Internet : son petit réseau neuronal, codé en C,
+  est entraîné sur des exemples intégrés au premier message. Il reconnait des formulations
+  sur le jeu (argent, santé, moral, société, offres, tournage, agenda, politique...)
+  et produit des réponses contextualisées avec les véritables données de la partie.
+  Il sait aussi répondre à plusieurs sujets généraux simples, mais ce n'est PAS un LLM
+  de taille comparable à ChatGPT : les questions hors de son domaine restent limitées.
+  Nouvelle mémoire locale persistante, dans ramzy_ai.mem à côté du jeu :
+    Apprends: Comment s'appelle le studio ? => Mon studio s'appelle X.
+    Retiens que je préfère les films dramatiques.
+    Que sais-tu de moi ?
+  Si le dossier est en lecture seule, le chat fonctionne mais ses nouveaux apprentissages
+  peuvent ne pas être sauvegardés. Les sauvegardes de partie préexistantes sont conservées.
+
+LABORATOIRE
+  - Glisse un atome (H, C, N, O, F, Cl, S, P) de la palette vers la paillasse (ou clique l'atome puis la paillasse).
+  - Liaisons : clique un atome puis un autre = liaison simple ; re-clique la même paire = double, triple, puis retrait.
+    Les anneaux montrent les valences : vert = complète, jaune = incomplète, rouge = dépassée (le jeu refuse de dépasser).
+  - Clic droit sur un atome ou une liaison = supprimer. Glisse un atome sur la palette pour le jeter.
+  - « Compléter en H » ajoute les hydrogènes manquants. « Analyser » (300 €) dit si la structure est connue, inédite ou instable.
+  - « Synthétiser » (coût = somme des atomes) :
+      * molécule RÉELLE connue (82 au catalogue : eau, éthanol, caféine, aspirine...) : prime la 1re fois ;
+      * molécule INÉDITE mais cohérente et stable : brevet, grosse prime + points de recherche ;
+      * molécule INEXISTANTE ET INSTABLE (valences incomplètes = radical libre, peroxydes, liaisons halogène-O/N, chaînes N/O,
+        diols géminaux, triple liaison en petit cycle...) : un VIRUS s'échappe du labo.
+  - Catalogue : recharge une molécule découverte sur la paillasse pour la complexifier.
+
+ÉPIDÉMIE
+  Quand un virus apparaît, tu choisis :
+  - « Combattre le virus » : niveau 2D aléatoire type Plants vs Zombies (grille 5 x 9). Les Ramzy remplacent les plantes,
+    les zombies utilisent l'image zombie. Clique les soleils pour les ramasser, choisis une carte puis une case.
+      Ramzy (100)            tire des éclats de rire
+      Ramzy Doré (50)        produit des soleils
+      Ramzy Vert (50)        mur (1 600 PV)
+      Ramzy Glacé (175)      tire des glaçons qui ralentissent
+      Ramzy Rouge (150)      explose en zone 3 x 3
+      Ramzy Scintillant (325) étoiles perforantes (touche 3 zombies)
+    Zombies : normal, à cône, sprinter, à seau, colosse. Une tondeuse « dernière chance » par ligne.
+    Vagues, types, lignes et horaires sont tirés au sort à chaque niveau ; la difficulté monte avec la virulence et l'infection
+    (équilibrage testé par simulation : dur mais jamais impossible). Le temps de la partie est figé pendant un combat.
+    Victoire : l'infection recule, quarantaine de 6 semaines, subvention. Défaite : l'infection grimpe de 15 points.
+  - « Laisser le virus se propager » : l'infection progresse de ~+20 % plus vite chaque semaine (santé, bonheur, notoriété, trésorerie
+    en pâtissent). À 100 % : apocalypse zombie, fin de partie. Tu peux toujours changer d'avis et combattre plus tard.
+
+Fichiers ajoutés : med_types.h, med.inc (chimie, épidémie, logique du niveau), gui_med.inc (interface), med_sprites.h (tes deux
+images réduites ; les variantes de couleur sont calculées au lancement). Anciennes sauvegardes compatibles.
+Tests Linux : gcc -O1 -DGUI_BUILD -w -o guitest ramzy.c  puis  ./guitest -10 (chimie)  -11 100 200 1 (équilibrage)  -12 (interface).
+Fiction : les règles de stabilité sont des heuristiques de jeu, pas de la vraie chimie.
+
+SCANDALES, BAD BUZZ & COUPS D'ÉCLAT (présidentielle)
+  Chaque semaine, des événements d'actualité frappent n'importe quel politicien (Ramzy compris s'il est candidat) : affaire d'emplois
+  fictifs, vidéo accablante, gaffe en direct, défections... ou, à l'inverse, séquence virale, ralliement, geste héroïque lors d'une attaque.
+  Les sondages bougent beaucoup plus qu'avant : un outsider à 1 % peut exploser et se qualifier pour le second tour, un favori peut
+  s'effondrer et être éliminé. L'année précédant le scrutin, l'actualité s'emballe (plus d'événements). Les titres apparaissent dans
+  le journal de la semaine (📰) avec l'effet sur les sondages.

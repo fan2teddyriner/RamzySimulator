@@ -1,0 +1,26 @@
+LIBRARY kernel32.dll
+EXPORTS
+GetStdHandle
+WriteFile
+ReadFile
+GetConsoleMode
+SetConsoleMode
+SetConsoleOutputCP
+SetConsoleCP
+SetConsoleTitleA
+ExitProcess
+GetTickCount
+QueryPerformanceCounter
+QueryPerformanceFrequency
+CreateFileA
+CloseHandle
+GetModuleHandleW
+MultiByteToWideChar
+CreateThread
+Sleep
+SetThreadPriority
+
+CreateProcessW
+GetExitCodeProcess
+GetModuleFileNameW
+SetCurrentDirectoryW

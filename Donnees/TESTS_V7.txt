@@ -1,0 +1,166 @@
+RAMZY SIMULATOR V7 - RAPPORT DE VERIFICATION
+Date (UTC) : 2026-11-24 13:05
+Build : Clang Windows x64 + lld-link, compilation sans erreur.
+
+=========== Test -92 ===========
+OK : 300 ticks/s du Dating Sim, pas de perte de charme (gain 900)
+OK : zombies, 992 ms simulées à 300 ticks/s
+OK : dégâts zombies constants (~100 DPS) : 99
+TEST HAUTE CADENCE : 0 échec(s)
+
+=========== Test -91 ===========
+OK : dating sim, 240 rafraîchissements et production passive
+OK : zombies, 400 rafraîchissements, 6384 ms de simulation
+TEST MINI-JEUX : 0 échec(s)
+
+=========== Test -12 ===========
+  atomes posés : 3 (attendu 3)
+  liaisons après clics : 2
+  liaisons (C-C, C-O) : 2 (attendu 2) ; ordre C-C = 1
+  C-C double : ordre 2
+  après triple + retrait : 1 liaison(s)
+  atome déplacé : (570,320)
+  après H : 9 atomes
+  formule C2H6O verdict 2 (attendu connu éthanol=2)
+  synthèse : Éthanol (C2H6O) ajouté au catalogue : +920 € de subvention, +2 pt de recherche.
+  fund=6558 nknown=1
+  clic droit : 9 -> 8 atomes
+  chargé : 9 atomes (onglet 0)
+  inédite : MOLÉCULE INÉDITE C8H18O ! Brevet déposé : +11100 € et +7 points de recherche. (verdict 3)
+  bidule : 3 atomes 2 liaisons
+  synthèse instable : CATASTROPHE : la structure CO2 est instable (valences non satisfaites : radical libre, structure inexistante et instable). Un virus s'échappe du labo !
+  vir=1 inf=4% pending=1
+  modal=12 (MD_VIRUS=12)
+  ignore=1 modal=0
+  une semaine : 40 -> 82 (dixièmes de %)
+  niveau actif : 1, sun=90, diff=125%, zombies=56
+  plante posée en (2,0) : 1
+  scène zombies : t=75s vivants=7 tués=2 état=0
+  après défaite : inf 520 -> 670 ; niveau actif 0
+  après victoire : inf 670 -> 250 ; virus=1
+  apocalypse : over=4
+  sauvegarde : nknown 1 -> 1, inédites 1 -> 1
+  med_init sur état vide : fund=6000
+médecine UI : OK (0 anomalies)
+
+=========== Test -77 ===========
+OK : 19 candidats adverses + Ramzy
+OK : Trois nouveaux candidats nommés
+OK : La France Humaniste adhérable, indépendants non adhérables
+OK : Poids initiaux exacts : 2 / 1 / 0,1 %
+OK : 100 % redistribués au total
+OK : Notoriété améliore significativement les intentions de vote
+OK : Parrainages augmentent l'élan + seuil 500
+OK : Pas de bonus infini au-delà de 500
+OK : >5 % : prêt soldé directement à la banque sans crédit privé
+OK : <5 % : trésorerie affectée au prêt puis reliquat personnel débité
+OK : Désistement : le crédit bancaire n'est pas effacé gratuitement
+PRESIDENTIELLE V5 : 0 échec(s)
+
+=========== Test -66 ===========
+OK: Économie initialisée
+OK: Superstars : exactement 500 000 euros
+OK: 50 quêtes présentes
+OK: Nouvelle partie : quêtes non acquises
+OK: Quête : 1M euros cumulés
+OK: Quête : 10 molécules
+OK: Eric disponible
+OK: Quête : flirt avec Eric
+OK: Inflation et dette évoluent sous un autre gouvernement
+OK: Inflation répercutée sur les dépenses personnelles
+OK: Politiques adverses influencent la trajectoire de la dette
+OK: Présidence démarrée
+OK: La vie courante continue pendant le mandat
+OK: Indicateurs synchronisés avec l'Élysée
+OK: Carrière et gestion hebdomadaire continuent
+OK: Économie conservée après démission
+OK: Onglet médaille accessible
+OK: Pagination des 50 quêtes
+OK: Bouton médaille en haut à droite
+OK: Dossier président visible pendant le mandat
+OK: Passage dans le dossier Carrière
+OK: Projets consultables pendant le mandat
+OK: Retour dans le dossier Président
+OK: Budget accessible depuis le dossier Président
+OK: Quête du décès uniquement sur déclenchement enregistré
+OK: Ancien format sauvegardable
+OK: Ancien format relisible
+OK: Extension en fin de structure compatible
+OK: Migration vers la nouvelle économie
+NOUVELLES FONCTIONS : 0 échec(s)
+
+=========== Test -65 ===========
+OK: Superstar dès la promotion 2026
+OK: Superstar: compétences maximales
+OK: Promotions biannuelles sans répétition
+OK: Année sans Superstar
+OK: Promotions biannuelles sans répétition
+OK: Remplacement d'un jeune espoir
+OK: Promotions biannuelles sans répétition
+OK: Année sans Superstar
+OK: Promotions biannuelles sans répétition
+OK: Remplacement d'un jeune espoir
+OK: Promotions biannuelles sans répétition
+OK: Année sans Superstar
+OK: Promotions biannuelles sans répétition
+OK: Remplacement d'un jeune espoir
+OK: Promotions biannuelles sans répétition
+OK: Année sans Superstar
+OK: Promotions biannuelles sans répétition
+OK: Remplacement d'un jeune espoir
+OK: Promotions biannuelles sans répétition
+OK: Année sans Superstar
+OK: Promotions biannuelles sans répétition
+OK: Remplacement d'un jeune espoir
+OK: Promotions biannuelles sans répétition
+OK: Année sans Superstar
+OK: Promotions biannuelles sans répétition
+OK: Remplacement d'un jeune espoir
+OK: Promotions biannuelles sans répétition
+OK: Année sans Superstar
+OK: Promotions biannuelles sans répétition
+OK: Remplacement d'un jeune espoir
+OK: Promotions biannuelles sans répétition
+OK: Année sans Superstar
+OK: Promotions biannuelles sans répétition
+OK: Remplacement d'un jeune espoir
+OK: Promotions biannuelles sans répétition
+OK: Année sans Superstar
+OK: Promotions biannuelles sans répétition
+OK: Remplacement d'un jeune espoir
+OK: Les dix Superstars distinctes sont passées
+OK: Superstar reste au maximum chaque année
+OK: Chantal: conversation bidirectionnelle
+OK: Chantal: formule demandée
+OK: Chantal: insulte quand dépenses > revenus
+OK: Chantal: aucune alerte en équilibre
+OK: Divorce initial possible depuis Famille
+OK: Divorce: bonheur baisse de 50
+OK: Dating Sim: partenaire disponible
+OK: En couple permet les fiançailles
+OK: Remariage effectif depuis En couple
+OK: Gérard: première demande acceptée
+OK: Gérard: un seul pouvoir par année
+OK: Gérard: aucun effet avant semaine 10
+OK: Gérard: million après dix semaines
+OK: Gérard: pas de nouvel usage la même année
+OK: Gérard: nouveau pouvoir l'année suivante
+OK: Gérard: production de charme doublée
+OK: Gérard: impossible de choisir Ramzy
+OK: Gérard: candidat adverse sélectionnable
+OK: Gérard: bonus politique différé
+OK: Event décès : conjoint retiré
+OK: Event loto : +1 euro
+OK: Event loto : +1 euro
+OK: Event incendie : -100 000 euros
+OK: Trois nouveaux événements effectivement tirables
+OK: Sauvegarde ancienne structure simulée
+OK: Ancienne structure toujours lisible
+OK: Superstar persistante dans les anciens champs
+BILAN: 0 échec(s)
+
+=========== Simulations zombie (40 parties) ===========
+niveau zombies (difficulté 100 %, robot niveau 1) : 22 victoires / 40 (55 %) · zombies par niveau en moyenne : 60
+sans défense : 0 victoires / 20
+
+REMARQUE : benchmarks FPS non effectués sur Windows. Les fréquences sont des cibles ; F9 affiche les valeurs sur le PC de jeu.
